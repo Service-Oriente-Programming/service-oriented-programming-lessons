@@ -15,4 +15,9 @@ const solveQuadraticEquation = (a, b, c) => {
     } else {
         const root1 = (-b + Math.sqrt(discriminant)) / (2 * a);
         const root2 = (-b - Math.sqrt(discriminant)) / (2 * a);
-        return [root1.toFixed(2), root2.toFixed(2)]; // Retu
+        return [root1.toFixed(2), root2.toFixed(2)]; // Return both roots rounded to 2 decimal places 
+    }
+};
+
+// Export the solveQuadraticEquation module
+module.exports = solveQuadraticEquation;
